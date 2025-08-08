@@ -1,0 +1,6 @@
+from collections import deque
+arr = [1, 3, -1, -3, 5, 3, 6, 7]
+k = 3
+q=deque()
+for i in range(k):
+    q.append(arr[i])
